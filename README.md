@@ -1,2 +1,9 @@
-# UNIBE-SOCIAL-NETWORK
-Aplicación en Python que simula una red social para estudiantes de UNIBE usando grafos y BFS. Permite crear usuarios, enviar solicitudes, ver amigos en común y obtener sugerencias, con una interfaz gráfica sencilla hecha en Tkinter.
+Red Social UNIBE es una aplicación desarrollada en Python que implementa un sistema tipo red social diseñado para estudiantes universitarios. Su funcionamiento se basa en estructuras de datos avanzadas, especialmente un grafo no dirigido, donde cada nodo representa a un usuario y cada arista representa una relación de amistad. Este enfoque permite modelar de forma eficiente las conexiones entre perfiles y facilita la ejecución de operaciones complejas sobre la red.
+
+El sistema integra varias estructuras de datos fundamentales para su funcionamiento interno. Utiliza listas enlazadas para manejar colecciones dinámicas de usuarios, pilas y colas para la gestión ordenada de solicitudes de amistad, y algoritmos de recorrido como Breadth-First Search (BFS) para explorar el grafo. Gracias a estos recorridos, la aplicación puede identificar amigos en común, calcular niveles de proximidad entre estudiantes y ofrecer recomendaciones de nuevos contactos en función de la distancia dentro del grafo.
+
+A nivel funcional, el backend permite registrar usuarios, enviar y recibir solicitudes, aceptar amistades y crear enlaces bidireccionales entre perfiles. Además, incorpora mecanismos para visualizar listas de amigos, analizar conexiones compartidas y generar sugerencias basadas en patrones reales de interacción dentro de la red.
+
+La aplicación cuenta también con una interfaz gráfica desarrollada en Tkinter, que facilita la interacción del usuario con todas las funcionalidades del sistema. Esta interfaz permite registrar nuevos perfiles, buscar estudiantes, administrar solicitudes, consultar amigos en común y visualizar recomendaciones dentro de un entorno intuitivo y accesible.
+
+En conjunto, este proyecto integra conceptos esenciales de estructuras de datos, teoría de grafos, algoritmos de búsqueda y desarrollo de interfaces, demostrando cómo estos elementos pueden combinarse para crear una solución funcional que simula el comportamiento de una red social académica.
